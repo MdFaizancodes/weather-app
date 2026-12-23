@@ -44,7 +44,12 @@ const locationName=document.querySelector(".locationName");
 
  const currentTempImg=document.querySelector(".currentTempImg");
  const iconType=weatherData.currentIcon;
-  currentTempImg.src=`./icons/weather/${iconType}.png`;
+ import(`./icons/weather/${iconType}.png`)
+ .then((module)=>{
+          currentTempImg.src=module.default
+        })
+.catch((error)=> console.error("Icon not found:", day.icon, error))
+  
  const Condition=document.querySelector(".current-condition");
  Condition.textContent=weatherData.currentConditions;
 
