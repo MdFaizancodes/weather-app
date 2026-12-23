@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+
+  
+<script defer src="main.js"></script></head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="location">
+        <div>
+          <h1 class="locationName"></h1>
+        </div>
+        <div class="dateTime"></div>
+      </div>
+
+      <form class="searchItems">
+        <input type="search" id="place" aria-label="Location" required>
+        <button type="submit" class="search">Search</button>
+      </form>
+
+
+    </div>
+
+    <div class="todayWeather">
+      <h1>Todays Weather</h1>
+    </div>
+
+    <div class="main-Contain">
+
+
+
+      <div class="currentTempContent">
+        <div class="left">
+          <div class="temp">
+            <div class="temp-today">
+              <h1></h1>
+            </div>
+
+            <button class="celsiusBt active">°C</button>
+            <div class="bar"></div>
+            <button class="fahrenheitBt">°F</button>
+
+          </div>
+          <div class="feelsLike-container">
+            <p class="feelsLike"></p>
+          </div>
+        </div>
+
+
+
+        <div class="right">
+          <img class="currentTempImg  weatherIcon">
+          <h3 class="current-condition"></h3>
+          <div class="right-maxMin">
+            <p class="temp-max"></p>
+            <p class="temp-min"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="currentConditions">
+        <div class="currentCondition-container">
+          <img src="d37c84ac548fe7d56eaa.png" class="Wind-speed icon">
+          <div>
+            <h3 class="Wind-speed-value"></h3>
+            <p class="Wind-speed">Wind speed</p>
+          </div>
+        </div>
+
+        <div class="currentCondition-container">
+          <img src="40c4f0a639cfb1ed4ec7.png" class="Humidity icon">
+          <div>
+            <h3 class="Humidity-value"></h3>
+            <p class="Humidity">Humidity</p>
+          </div>
+        </div>
+
+        <div class="currentCondition-container">
+          <img src="80355c7fcd0ede33d286.png" class="Pressure icon">
+          <div>
+            <h3 class="Pressure-value"></h3>
+            <p class="Pressure">Pressure</p>
+          </div>
+        </div>
+
+        <div class="currentCondition-container">
+          <img src="64300eaad238f0005426.png" class="Rain-probability icon">
+          <div>
+            <h3 class="Rain-probability-value"></h3>
+            <p class="Rain-probability">Rain probability</p>
+          </div>
+        </div>
+
+        <div class="currentCondition-container">
+          <img src="a4400d96bd2eaa9066cd.png" class="Sunrise icon">
+          <div>
+            <h3 class="Sunrise-value"></h3>
+            <p class="Sunrise">Sunrise</p>
+          </div>
+        </div>
+
+
+        <div class="currentCondition-container">
+          <img src="a83bfa88dbe871dfb16d.png" alt="" class="Sunset icon">
+          <div>
+            <h3 class="Sunset-value"></h3>
+            <p class="Sunset">Sunset</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="next-day">
+      <h1>Next 7 days weather</h1>
+    </div>
+
+    <div class="cardContainer">
+    
+    </div>
+
+  </div>
+<footer>
+  <p>Icons by <a href="https://icons8.com/" target="_blank" rel="noopener">Icons8</a></p>
+  <p>Weather data by <a href="https://www.visualcrossing.com/">Visual Crossing</a></p>
+</footer>
+</body>
+
+</html>
